@@ -1,0 +1,10 @@
+.box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 500px;
+    height: 500px;
+    gap: 50px;
+    flex-direction: column;
+    background-color: aqua;
+}
